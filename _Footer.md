@@ -1,3 +1,5 @@
+
+<img width="3168" height="3021" alt="IMG_7690" src="https://github.com/user-attachments/assets/adcce9e7-ea38-4340-8704-532da1d765ea" />
 Project Outline I. 
 Project Description A. The Expense Tracker is a simple app that helps users keep track of their expenses. 
 B. Users will be able to enter expenses and view them in the app. 
