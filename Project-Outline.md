@@ -67,3 +67,26 @@ C. Allow users to quickly enter and review their expenses.
 
 D. Complete a working version of the app by the end of the term.
   
+## VIII. Changes to Project Outline
+
+Since my original outline, I have created wireframes to show how I want my Expense Tracker app to look. I have also planned out the main screens, including the home screen, adding expenses, and viewing spending information. I decided to include expense categories and a monthly budget feature to help users better manage their money. These changes helped me organize my ideas before starting the actual development in Android Studio.
+
+## IX. Version Changelog
+
+**Version 0.1 – Previous Updates**
+- Created my original project outline.
+- Set up my GitHub repository.
+- Added a README explaining the project.
+
+**Version 0.2 – Current Updates**
+- Created wireframes for the app.
+- Planned the main screens and features.
+- Added more details about expense categories and monthly budgets.
+- Updated the project outline.
+
+**Version 0.3 – Future Updates**
+- Start building the app in Android Studio.
+- Add the ability to enter and view expenses.
+- Create a feature to calculate total spending.
+- Test the app and fix any errors.
+- Upload the completed code to GitHub and update the README.
